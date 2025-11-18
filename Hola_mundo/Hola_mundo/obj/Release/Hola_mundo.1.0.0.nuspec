@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Hola_mundo</id>
+    <version>1.0.0</version>
+    <authors>Hola_mundo</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\KeinerAndresCanoNarv\source\repos\Hola_mundo\Hola_mundo\bin\Release\net8.0\Hola_mundo.runtimeconfig.json" target="lib\net8.0\Hola_mundo.runtimeconfig.json" />
+    <file src="C:\Users\KeinerAndresCanoNarv\source\repos\Hola_mundo\Hola_mundo\bin\Release\net8.0\Hola_mundo.dll" target="lib\net8.0\Hola_mundo.dll" />
+  </files>
+</package>

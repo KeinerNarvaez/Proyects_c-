@@ -1,0 +1,14 @@
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\bin\Debug\net8.0\leerArray.exe
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\bin\Debug\net8.0\leerArray.deps.json
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\bin\Debug\net8.0\leerArray.runtimeconfig.json
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\bin\Debug\net8.0\leerArray.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\bin\Debug\net8.0\leerArray.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.AssemblyInfoInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.AssemblyInfo.cs
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.csproj.CoreCompileInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\refint\leerArray.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\leerArray.genruntimeconfig.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\leerArray\leerArray\obj\Debug\net8.0\ref\leerArray.dll

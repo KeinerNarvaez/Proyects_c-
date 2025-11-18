@@ -1,0 +1,14 @@
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\bin\Debug\net8.0\figuras_estrellas.exe
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\bin\Debug\net8.0\figuras_estrellas.deps.json
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\bin\Debug\net8.0\figuras_estrellas.runtimeconfig.json
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\bin\Debug\net8.0\figuras_estrellas.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\bin\Debug\net8.0\figuras_estrellas.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.AssemblyInfoInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.AssemblyInfo.cs
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.csproj.CoreCompileInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\refint\figuras_estrellas.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\figuras_estrellas.genruntimeconfig.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\figuras_estrellas\figuras_estrellas\obj\Debug\net8.0\ref\figuras_estrellas.dll

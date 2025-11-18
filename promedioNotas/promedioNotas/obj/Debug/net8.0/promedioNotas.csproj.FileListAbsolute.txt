@@ -1,0 +1,14 @@
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\bin\Debug\net8.0\promedioNotas.exe
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\bin\Debug\net8.0\promedioNotas.deps.json
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\bin\Debug\net8.0\promedioNotas.runtimeconfig.json
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\bin\Debug\net8.0\promedioNotas.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\bin\Debug\net8.0\promedioNotas.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.AssemblyInfoInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.AssemblyInfo.cs
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.csproj.CoreCompileInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\refint\promedioNotas.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\promedioNotas.genruntimeconfig.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\promedioNotas\promedioNotas\obj\Debug\net8.0\ref\promedioNotas.dll

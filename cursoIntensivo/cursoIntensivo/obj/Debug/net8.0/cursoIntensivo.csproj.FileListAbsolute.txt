@@ -1,0 +1,14 @@
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\bin\Debug\net8.0\cursoIntensivo.exe
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\bin\Debug\net8.0\cursoIntensivo.deps.json
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\bin\Debug\net8.0\cursoIntensivo.runtimeconfig.json
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\bin\Debug\net8.0\cursoIntensivo.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\bin\Debug\net8.0\cursoIntensivo.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.AssemblyInfoInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.AssemblyInfo.cs
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.csproj.CoreCompileInputs.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\refint\cursoIntensivo.dll
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.pdb
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\cursoIntensivo.genruntimeconfig.cache
+C:\Users\KeinerAndresCanoNarv\source\repos\cursoIntensivo\cursoIntensivo\obj\Debug\net8.0\ref\cursoIntensivo.dll

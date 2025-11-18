@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "dgSpecHash": "2NuJMGgvNJc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\adivinanza\\adivinanza\\adivinanza.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\ecocore\\7.2.0.17028\\ecocore.7.2.0.17028.nupkg.sha512",
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\ecowindowsforms\\7.2.0.17028\\ecowindowsforms.7.2.0.17028.nupkg.sha512",
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.306\\microsoft.net.sdk.compilers.toolset.9.0.306.nupkg.sha512",
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.21\\microsoft.windowsdesktop.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.21\\microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.21\\microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.21\\microsoft.netcore.app.host.win-x64.8.0.21.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"EcoCore 7.2.0.17028\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "libraryId": "EcoCore",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"EcoWindowsForms 7.2.0.17028\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "libraryId": "EcoWindowsForms",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

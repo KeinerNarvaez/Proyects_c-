@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\figuras_estrellas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84DC9AF6-C014-4697-8362-F220CEC3BA44}|figuras_estrellas\\figuras_estrellas.csproj|c:\\users\\keinerandrescanonarv\\source\\repos\\figuras_estrellas\\figuras_estrellas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84DC9AF6-C014-4697-8362-F220CEC3BA44}|figuras_estrellas\\figuras_estrellas.csproj|solutionrelative:figuras_estrellas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\figuras_estrellas\\figuras_estrellas\\Program.cs",
+              "RelativeDocumentMoniker": "figuras_estrellas\\Program.cs",
+              "ToolTip": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\figuras_estrellas\\figuras_estrellas\\Program.cs",
+              "RelativeToolTip": "figuras_estrellas\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T18:33:11.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

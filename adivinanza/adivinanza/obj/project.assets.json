@@ -1,0 +1,181 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "EcoCore/7.2.0.17028": {
+        "type": "package",
+        "compile": {
+          "lib/net40/MDriven.Net.Http.dll": {}
+        },
+        "runtime": {
+          "lib/net40/MDriven.Net.Http.dll": {}
+        }
+      },
+      "EcoWindowsForms/7.2.0.17028": {
+        "type": "package",
+        "dependencies": {
+          "EcoCore": "7.2.0.17028"
+        },
+        "compile": {
+          "lib/net40/Eco.Windows.Forms.dll": {}
+        },
+        "runtime": {
+          "lib/net40/Eco.Windows.Forms.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EcoCore/7.2.0.17028": {
+      "sha512": "egpitj+RUWUquYf7Ph/eq8TcG2JGHTEfS0bfOQCPDpcQagvkcBgATfQZDRQzj9EvC3VgkVh63IaqSPFmsiBIjw==",
+      "type": "package",
+      "path": "ecocore/7.2.0.17028",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "EcoCore.nuspec.org",
+        "ecocore.7.2.0.17028.nupkg.sha512",
+        "ecocore.nuspec",
+        "lib/net40/MDriven.Net.Http.dll"
+      ]
+    },
+    "EcoWindowsForms/7.2.0.17028": {
+      "sha512": "CTxDmLIXxIZltRAiUms9QQUusYA/5xFjwCj6Reily1P2mT26yX7UgXOaqXdix2MD8pEoC7MG7cyMl7WKI4/KxA==",
+      "type": "package",
+      "path": "ecowindowsforms/7.2.0.17028",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "EcoWindowsForms.nuspec.org",
+        "ecowindowsforms.7.2.0.17028.nupkg.sha512",
+        "ecowindowsforms.nuspec",
+        "lib/net40/Eco.Windows.Forms.dll"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "EcoWindowsForms >= 7.2.0.17028"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\adivinanza\\adivinanza\\adivinanza.csproj",
+      "projectName": "adivinanza",
+      "projectPath": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\adivinanza\\adivinanza\\adivinanza.csproj",
+      "packagesPath": "C:\\Users\\KeinerAndresCanoNarv\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\KeinerAndresCanoNarv\\source\\repos\\adivinanza\\adivinanza\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\KeinerAndresCanoNarv\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "dependencies": {
+          "EcoWindowsForms": {
+            "target": "Package",
+            "version": "[7.2.0.17028, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.21, 8.0.21]"
+          },
+          {
+            "name": "Microsoft.Net.Sdk.Compilers.Toolset",
+            "version": "[9.0.306, 9.0.306]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.21, 8.0.21]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.21, 8.0.21]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.21, 8.0.21]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"EcoCore 7.2.0.17028\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "libraryId": "EcoCore",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"EcoWindowsForms 7.2.0.17028\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "libraryId": "EcoWindowsForms",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
